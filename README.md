@@ -11,8 +11,6 @@ The end goal is to build **my own chess bot that I can play against**. The game 
 3. **Learned evaluation:** a small neural network trained on real games and positions (for example from the Lichess open database) to judge how good a position is.
 4. **Self-play:** reinforcement learning, where the bot plays against itself and improves from wins and losses.
 
-The bot will play white, so I can play black.
-
 ## Current status
 
 - [x] Pixel-art chessboard (8×8, 16×16 pixel squares)
